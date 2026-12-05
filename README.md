@@ -8,7 +8,7 @@ Capstone Asah 2026 (Dicoding × GoTo) · Tim **A26-CS121** · Bagian Data Scienc
 | Dashboard analisis data (Streamlit) | https://dashboard-mmt.streamlit.app/ |
 | Repositori ini | _isi link repo GitHub_ |
 
-> **Catatan data.** Nama, kategori, dan deskripsi produk berasal dari UMKM. Data pelanggan, armada mesin, pesanan, dan harga adalah **data sintetis** buatan tim karena UMKM belum memiliki catatan digital. Semua angka hasil analisis dan model di repositori ini adalah ilustrasi metode, **bukan** kondisi bisnis CV. Mitra Mulia Teknik.
+> **Catatan data.** Nama, kategori, dan deskripsi produk berasal dari UMKM. Data pelanggan, armada mesin, pesanan, harga, dan ulasan adalah **data sintetis** buatan tim karena UMKM belum memiliki catatan digital. Semua angka hasil analisis dan model di repositori ini adalah ilustrasi metode, **bukan** kondisi bisnis CV. Mitra Mulia Teknik.
 
 ---
 
@@ -51,7 +51,7 @@ Urutan membaca notebook: `01_eda` → `02_rekomendasi` → `03_prediksi_batal`.
 | Data | Sumber | Keterangan |
 |---|---|---|
 | 80 produk (nama, kategori, deskripsi) | **Data primer UMKM** | `Dataset/raw/List_Produk_MMT_-_Dengan_Deskripsi.xlsx` |
-| 500 ulasan berlabel sentimen | Tim AI (Pandu), sintetis | `Dataset/raw/Dataset_Sentimen_..._500_Review.xlsx`, disambungkan ke ID produk di `Dataset/data/reviews.csv` |
+| 500 ulasan berlabel sentimen | **Sintetis**, dibuat oleh Pandu (anggota tim) untuk fitur analisis sentimen | Disambungkan ke ID produk di `Dataset/data/reviews.csv` agar sama dengan katalog. **Tidak dipakai** di analisis dan model DS di repositori ini |
 | 6 jenis jasa servis | Asumsi tim dari alur servis hasil wawancara | Ditandai `perlu_konfirmasi_umkm` |
 | Harga, pelanggan, mesin, pesanan | **Sintetis** (`generate_dummy_data.py`, seed 2026) | Periode Jan 2025 – Nov 2026 |
 
@@ -64,13 +64,45 @@ Urutan membaca notebook: `01_eda` → `02_rekomendasi` → `03_prediksi_batal`.
 | `machines.csv` | 212 | Kompresor milik pelanggan: merek, model, tipe |
 | `orders.csv` | 1.485 | Pesanan/inquiry: waktu, kanal, jenis, waktu respon, status |
 | `order_items.csv` | 4.290 | Item di tiap pesanan |
-| `reviews.csv` | 500 | Ulasan dari tim AI dengan `product_id` |
+| `reviews.csv` | 500 | Ulasan sintetis buatan Pandu, ditambah `product_id` |
 
 Kamus data lengkap ada di [`Dataset/README_DATA.md`](Dataset/README_DATA.md).
 
 ### 3.3 Cara pembuatan data sintetis
 
-Data dibuat berbasis skenario agar menyerupai karakteristik bengkel kompresor: setiap pelanggan memiliki armada mesin dengan merek tertentu, dan part bermerek hanya dipesan untuk mesin merek yang sama. Skenario pesanan terdiri dari servis berkala, perbaikan (keluhan → tingkat kerusakan → part terkait), beli part, beli unit, dan diagnosis. Generator juga menanam pola musiman (turun saat Ramadan, naik menjelang akhir tahun) dan hubungan antara lama respon dengan peluang batal.
+Data pesanan dibuat oleh `Dataset/generate_dummy_data.py`. Generator tidak mengacak angka secara bebas, tetapi menyimulasikan cara kerja bengkel kompresor berdasarkan alur bisnis dari wawancara, supaya data menyerupai karakteristik data asli. Prosesnya berjalan dalam empat tahap.
+
+**Tahap 1: Katalog (`items.csv`).** List produk UMKM dirapikan (lihat 3.4), ditambah 6 jasa servis, lalu setiap item diberi harga estimasi per subkategori. Harga unit kompresor dihitung dari perkiraan daya (kW) yang diambil dari kode model, misalnya GA11 → 11 kW.
+
+**Tahap 2: Pelanggan dan mesin (`customers.csv`, `machines.csv`).** Dibuat 130 pelanggan anonim dengan sektor industri, kota (mayoritas Surabaya, Sidoarjo, Gresik), dan skala usaha (kecil 45%, menengah 35%, besar 20%). Setiap pelanggan memiliki 1–5 kompresor. Merek mesin dipilih berdasarkan bobot popularitas (Atlas Copco dan Kaeser paling umum). Sekitar 60% pelanggan sudah ada sebelum 2025, sisanya bergabung bertahap, sehingga ada pelanggan baru dari waktu ke waktu.
+
+**Tahap 3: Pesanan (`orders.csv`, `order_items.csv`).** Setiap pesanan dibuat dari salah satu skenario berikut. Isi pesanan menyesuaikan merek mesin pelanggan.
+
+| Skenario | Isi pesanan |
+|---|---|
+| Servis berkala | Jasa servis + oli + oil filter, kadang air filter, separator, prefilter |
+| Perbaikan | Keluhan (overheat, bocor oli, tekanan tidak stabil, error controller, kondensat, mesin mati) → tingkat kerusakan (ringan/sedang di lokasi, berat ke bengkel) → jasa perbaikan + part yang sesuai keluhan |
+| Beli part | 1–3 consumable; oli biasanya dibeli bersama oil filter |
+| Beli unit | Unit kompresor + jasa instalasi, kadang prefilter, auto drain, oli |
+| Diagnosis | Jasa pengecekan saja |
+
+Pelanggan kontrak servis datang ulang secara terjadwal (skala besar ±3 bulan, menengah ±4 bulan, kecil ±6 bulan). Pesanan lain muncul acak dengan rata-rata ±52 per bulan, dikalikan faktor tren dan musim: naik ±14% per tahun, turun saat Ramadan, naik menjelang akhir tahun. Keluhan overheat diperbanyak pada musim kemarau (Juli–Oktober).
+
+**Tahap 4: Waktu respon dan status.** Waktu respon bergantung pada jam masuk pesanan. Pada jam kerja, pesan biasanya dibalas sekitar 1 jam, atau sekitar 5 jam bila teknisi sedang di lapangan (peluang 45%). Pesanan di luar jam kerja baru dibalas keesokan pagi. Peluang batal dihitung dengan
+
+$$P(\text{batal}) = \frac{1}{1 + e^{-(\beta_{\text{skenario}} + 0{,}09 \cdot \min(\text{respon}, 30))}}$$
+
+dengan $\beta$ berbeda per skenario (pembelian unit paling mudah batal, servis berkala paling jarang). Alasan batal dipilih acak, dan "respon lambat" makin sering muncul bila waktu respon makin lama. Harga transaksi diberi variasi ±8% dari harga estimasi untuk meniru negosiasi.
+
+Generator memakai **seed tetap (2026)**, jadi menjalankannya ulang selalu menghasilkan data yang sama persis:
+
+```bash
+cd Dataset
+python generate_dummy_data.py --input raw/List_Produk_MMT_-_Dengan_Deskripsi.xlsx --out data
+python validate_data.py --data data
+```
+
+Karena pola di atas ditanam oleh generator, hasil analisis dan model akan menemukan kembali pola tersebut. Angka-angka di repositori ini dipakai untuk menunjukkan metode, bukan sebagai temuan tentang pelanggan asli.
 
 ### 3.4 Pembersihan data produk dari UMKM
 
@@ -245,7 +277,7 @@ cd admin-dashboard && npm install && npm run dev
 | Full-stack (versi tabel) | `outputs/product_recommendations.csv` | Import ke Supabase, query `WHERE product_id = :id ORDER BY rank` |
 | Full-stack (dashboard admin) | folder `admin-dashboard/src` | Salin ke repo web sebagai route `/admin/dashboard` |
 | Backend (data produk) | `Dataset/data/items.csv` | `api_id` = ID produk (nomor urut list UMKM 1–80), jasa 1–6 |
-| Tim AI | `Dataset/data/items.csv`, `reviews.csv` | ID produk sama dengan katalog dan rekomendasi |
+| Analisis sentimen & semantic search | `Dataset/data/items.csv`, `reviews.csv` | ID produk sama dengan katalog dan rekomendasi |
 
 Kesepakatan format data dan ID: [`docs/API_CONTRACT_DS_usulan.md`](docs/API_CONTRACT_DS_usulan.md).
 
