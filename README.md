@@ -4,9 +4,9 @@ Capstone Asah 2026 (Dicoding × GoTo) · Tim **A26-CS121** · Bagian Data Scienc
 
 | | Link |
 |---|---|
-| Dashboard admin (React, untuk web katalog) | https://capstone-asah-ds.vercel.app/ |
-| Dashboard analisis data (Streamlit) | https://dashboard-mmt.streamlit.app/ |
-| Repositori ini | _isi link repo GitHub_ |
+| Dashboard admin (React, untuk web katalog) | https://capstone-asah-ds.vercel.app |
+| Dashboard analisis data (Streamlit) | https://dashboard-mmt.streamlit.app |
+| Repositori ini | https://github.com/HorasioGit/capstone-mmt-data-science.git |
 
 > **Catatan data.** Nama, kategori, dan deskripsi produk berasal dari UMKM. Data pelanggan, armada mesin, pesanan, harga, dan ulasan adalah **data sintetis** buatan tim karena UMKM belum memiliki catatan digital. Semua angka hasil analisis dan model di repositori ini adalah ilustrasi metode, **bukan** kondisi bisnis CV. Mitra Mulia Teknik.
 
@@ -51,7 +51,7 @@ Urutan membaca notebook: `01_eda` → `02_rekomendasi` → `03_prediksi_batal`.
 | Data | Sumber | Keterangan |
 |---|---|---|
 | 80 produk (nama, kategori, deskripsi) | **Data primer UMKM** | `Dataset/raw/List_Produk_MMT_-_Dengan_Deskripsi.xlsx` |
-| 500 ulasan berlabel sentimen | **Sintetis**, dibuat oleh Pandu (anggota tim) untuk fitur analisis sentimen | Disambungkan ke ID produk di `Dataset/data/reviews.csv` agar sama dengan katalog. **Tidak dipakai** di analisis dan model DS di repositori ini |
+| 500 ulasan berlabel sentimen | **Sintetis**, dibuat oleh Pandu untuk fitur analisis sentimen | Disambungkan ke ID produk di `Dataset/data/reviews.csv` agar sama dengan katalog. **Tidak dipakai** di analisis dan model DS di repositori ini |
 | 6 jenis jasa servis | Asumsi tim dari alur servis hasil wawancara | Ditandai `perlu_konfirmasi_umkm` |
 | Harga, pelanggan, mesin, pesanan | **Sintetis** (`generate_dummy_data.py`, seed 2026) | Periode Jan 2025 – Nov 2026 |
 
@@ -232,7 +232,7 @@ ROC-AUC berada di kisaran menengah karena sebagian pembatalan memang acak (harga
 
 ## 7. Dashboard
 
-### 7.1 Dashboard admin — https://capstone-asah-ds.vercel.app/
+### 7.1 Dashboard admin — https://capstone-asah-ds.vercel.app
 
 Untuk pemilik usaha, akan digabung ke web katalog sebagai halaman admin (read-only, bukan CMS).
 
@@ -242,7 +242,7 @@ Untuk pemilik usaha, akan digabung ke web katalog sebagai halaman admin (read-on
 
 Detail teknis dan panduan integrasi: [`admin-dashboard/README.md`](admin-dashboard/README.md).
 
-### 7.2 Dashboard analisis — https://dashboard-mmt.streamlit.app/
+### 7.2 Dashboard analisis — https://dashboard-mmt.streamlit.app
 
 Untuk tim dan penilai. Tab Ringkasan, Produk & Jasa, Respon & Pembatalan, Servis, dan Data; filter periode, kategori, sektor, kota, skala usaha; **upload CSV** untuk memperbarui data (dengan validasi kolom). Detail: [`streamlit_app/README.md`](streamlit_app/README.md).
 
