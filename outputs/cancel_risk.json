@@ -1,0 +1,446 @@
+{
+  "is_synthetic": true,
+  "model": "Gradient Boosting",
+  "threshold_probability": 0.249,
+  "metrics_test": {
+    "f1": 0.476,
+    "precision": 0.374,
+    "recall": 0.654,
+    "roc_auc": 0.66,
+    "pr_auc": 0.385
+  },
+  "risk_curve": [
+    {
+      "skenario": "beli_part",
+      "waktu_respon_jam": 0.5,
+      "risiko_batal": 0.142
+    },
+    {
+      "skenario": "beli_part",
+      "waktu_respon_jam": 1.0,
+      "risiko_batal": 0.142
+    },
+    {
+      "skenario": "beli_part",
+      "waktu_respon_jam": 2.0,
+      "risiko_batal": 0.17
+    },
+    {
+      "skenario": "beli_part",
+      "waktu_respon_jam": 3.0,
+      "risiko_batal": 0.175
+    },
+    {
+      "skenario": "beli_part",
+      "waktu_respon_jam": 6.0,
+      "risiko_batal": 0.269
+    },
+    {
+      "skenario": "beli_part",
+      "waktu_respon_jam": 9.0,
+      "risiko_batal": 0.269
+    },
+    {
+      "skenario": "beli_part",
+      "waktu_respon_jam": 12.0,
+      "risiko_batal": 0.344
+    },
+    {
+      "skenario": "beli_part",
+      "waktu_respon_jam": 18.0,
+      "risiko_batal": 0.455
+    },
+    {
+      "skenario": "beli_part",
+      "waktu_respon_jam": 24.0,
+      "risiko_batal": 0.455
+    },
+    {
+      "skenario": "beli_part",
+      "waktu_respon_jam": 36.0,
+      "risiko_batal": 0.455
+    },
+    {
+      "skenario": "beli_unit",
+      "waktu_respon_jam": 0.5,
+      "risiko_batal": 0.236
+    },
+    {
+      "skenario": "beli_unit",
+      "waktu_respon_jam": 1.0,
+      "risiko_batal": 0.236
+    },
+    {
+      "skenario": "beli_unit",
+      "waktu_respon_jam": 2.0,
+      "risiko_batal": 0.281
+    },
+    {
+      "skenario": "beli_unit",
+      "waktu_respon_jam": 3.0,
+      "risiko_batal": 0.289
+    },
+    {
+      "skenario": "beli_unit",
+      "waktu_respon_jam": 6.0,
+      "risiko_batal": 0.34
+    },
+    {
+      "skenario": "beli_unit",
+      "waktu_respon_jam": 9.0,
+      "risiko_batal": 0.34
+    },
+    {
+      "skenario": "beli_unit",
+      "waktu_respon_jam": 12.0,
+      "risiko_batal": 0.423
+    },
+    {
+      "skenario": "beli_unit",
+      "waktu_respon_jam": 18.0,
+      "risiko_batal": 0.5
+    },
+    {
+      "skenario": "beli_unit",
+      "waktu_respon_jam": 24.0,
+      "risiko_batal": 0.5
+    },
+    {
+      "skenario": "beli_unit",
+      "waktu_respon_jam": 36.0,
+      "risiko_batal": 0.5
+    },
+    {
+      "skenario": "diagnosis",
+      "waktu_respon_jam": 0.5,
+      "risiko_batal": 0.169
+    },
+    {
+      "skenario": "diagnosis",
+      "waktu_respon_jam": 1.0,
+      "risiko_batal": 0.169
+    },
+    {
+      "skenario": "diagnosis",
+      "waktu_respon_jam": 2.0,
+      "risiko_batal": 0.196
+    },
+    {
+      "skenario": "diagnosis",
+      "waktu_respon_jam": 3.0,
+      "risiko_batal": 0.202
+    },
+    {
+      "skenario": "diagnosis",
+      "waktu_respon_jam": 6.0,
+      "risiko_batal": 0.284
+    },
+    {
+      "skenario": "diagnosis",
+      "waktu_respon_jam": 9.0,
+      "risiko_batal": 0.284
+    },
+    {
+      "skenario": "diagnosis",
+      "waktu_respon_jam": 12.0,
+      "risiko_batal": 0.361
+    },
+    {
+      "skenario": "diagnosis",
+      "waktu_respon_jam": 18.0,
+      "risiko_batal": 0.474
+    },
+    {
+      "skenario": "diagnosis",
+      "waktu_respon_jam": 24.0,
+      "risiko_batal": 0.474
+    },
+    {
+      "skenario": "diagnosis",
+      "waktu_respon_jam": 36.0,
+      "risiko_batal": 0.474
+    },
+    {
+      "skenario": "perbaikan",
+      "waktu_respon_jam": 0.5,
+      "risiko_batal": 0.141
+    },
+    {
+      "skenario": "perbaikan",
+      "waktu_respon_jam": 1.0,
+      "risiko_batal": 0.141
+    },
+    {
+      "skenario": "perbaikan",
+      "waktu_respon_jam": 2.0,
+      "risiko_batal": 0.168
+    },
+    {
+      "skenario": "perbaikan",
+      "waktu_respon_jam": 3.0,
+      "risiko_batal": 0.174
+    },
+    {
+      "skenario": "perbaikan",
+      "waktu_respon_jam": 6.0,
+      "risiko_batal": 0.269
+    },
+    {
+      "skenario": "perbaikan",
+      "waktu_respon_jam": 9.0,
+      "risiko_batal": 0.269
+    },
+    {
+      "skenario": "perbaikan",
+      "waktu_respon_jam": 12.0,
+      "risiko_batal": 0.344
+    },
+    {
+      "skenario": "perbaikan",
+      "waktu_respon_jam": 18.0,
+      "risiko_batal": 0.455
+    },
+    {
+      "skenario": "perbaikan",
+      "waktu_respon_jam": 24.0,
+      "risiko_batal": 0.455
+    },
+    {
+      "skenario": "perbaikan",
+      "waktu_respon_jam": 36.0,
+      "risiko_batal": 0.455
+    },
+    {
+      "skenario": "servis_berkala",
+      "waktu_respon_jam": 0.5,
+      "risiko_batal": 0.085
+    },
+    {
+      "skenario": "servis_berkala",
+      "waktu_respon_jam": 1.0,
+      "risiko_batal": 0.085
+    },
+    {
+      "skenario": "servis_berkala",
+      "waktu_respon_jam": 2.0,
+      "risiko_batal": 0.094
+    },
+    {
+      "skenario": "servis_berkala",
+      "waktu_respon_jam": 3.0,
+      "risiko_batal": 0.097
+    },
+    {
+      "skenario": "servis_berkala",
+      "waktu_respon_jam": 6.0,
+      "risiko_batal": 0.179
+    },
+    {
+      "skenario": "servis_berkala",
+      "waktu_respon_jam": 9.0,
+      "risiko_batal": 0.179
+    },
+    {
+      "skenario": "servis_berkala",
+      "waktu_respon_jam": 12.0,
+      "risiko_batal": 0.281
+    },
+    {
+      "skenario": "servis_berkala",
+      "waktu_respon_jam": 18.0,
+      "risiko_batal": 0.41
+    },
+    {
+      "skenario": "servis_berkala",
+      "waktu_respon_jam": 24.0,
+      "risiko_batal": 0.41
+    },
+    {
+      "skenario": "servis_berkala",
+      "waktu_respon_jam": 36.0,
+      "risiko_batal": 0.41
+    }
+  ],
+  "priority_examples": [
+    {
+      "order_id": "ORD-01276",
+      "tanggal_order": "2026-09-05 17:50",
+      "skenario": "beli_part",
+      "skala_usaha": "kecil",
+      "waktu_respon_jam": 38.78,
+      "risiko_batal": 0.56,
+      "status": "batal"
+    },
+    {
+      "order_id": "ORD-01336",
+      "tanggal_order": "2026-10-01 17:11",
+      "skenario": "perbaikan",
+      "skala_usaha": "besar",
+      "waktu_respon_jam": 15.67,
+      "risiko_batal": 0.542,
+      "status": "batal"
+    },
+    {
+      "order_id": "ORD-01400",
+      "tanggal_order": "2026-10-26 17:12",
+      "skenario": "beli_part",
+      "skala_usaha": "menengah",
+      "waktu_respon_jam": 15.65,
+      "risiko_batal": 0.535,
+      "status": "selesai"
+    },
+    {
+      "order_id": "ORD-01458",
+      "tanggal_order": "2026-11-17 17:54",
+      "skenario": "beli_part",
+      "skala_usaha": "menengah",
+      "waktu_respon_jam": 14.97,
+      "risiko_batal": 0.535,
+      "status": "selesai"
+    },
+    {
+      "order_id": "ORD-01270",
+      "tanggal_order": "2026-09-01 20:16",
+      "skenario": "beli_part",
+      "skala_usaha": "menengah",
+      "waktu_respon_jam": 16.12,
+      "risiko_batal": 0.519,
+      "status": "selesai"
+    },
+    {
+      "order_id": "ORD-01357",
+      "tanggal_order": "2026-10-10 17:56",
+      "skenario": "diagnosis",
+      "skala_usaha": "besar",
+      "waktu_respon_jam": 40.61,
+      "risiko_batal": 0.517,
+      "status": "selesai"
+    },
+    {
+      "order_id": "ORD-01382",
+      "tanggal_order": "2026-10-20 17:02",
+      "skenario": "beli_part",
+      "skala_usaha": "menengah",
+      "waktu_respon_jam": 20.75,
+      "risiko_batal": 0.515,
+      "status": "batal"
+    },
+    {
+      "order_id": "ORD-01307",
+      "tanggal_order": "2026-09-21 17:37",
+      "skenario": "perbaikan",
+      "skala_usaha": "menengah",
+      "waktu_respon_jam": 20.43,
+      "risiko_batal": 0.515,
+      "status": "selesai"
+    },
+    {
+      "order_id": "ORD-01383",
+      "tanggal_order": "2026-10-20 17:29",
+      "skenario": "beli_part",
+      "skala_usaha": "menengah",
+      "waktu_respon_jam": 15.22,
+      "risiko_batal": 0.515,
+      "status": "batal"
+    },
+    {
+      "order_id": "ORD-01358",
+      "tanggal_order": "2026-10-10 18:13",
+      "skenario": "beli_part",
+      "skala_usaha": "menengah",
+      "waktu_respon_jam": 39.05,
+      "risiko_batal": 0.515,
+      "status": "batal"
+    },
+    {
+      "order_id": "ORD-01446",
+      "tanggal_order": "2026-11-13 17:11",
+      "skenario": "beli_part",
+      "skala_usaha": "besar",
+      "waktu_respon_jam": 16.35,
+      "risiko_batal": 0.515,
+      "status": "selesai"
+    },
+    {
+      "order_id": "ORD-01389",
+      "tanggal_order": "2026-10-22 17:25",
+      "skenario": "beli_part",
+      "skala_usaha": "menengah",
+      "waktu_respon_jam": 16.06,
+      "risiko_batal": 0.515,
+      "status": "selesai"
+    },
+    {
+      "order_id": "ORD-01392",
+      "tanggal_order": "2026-10-23 17:10",
+      "skenario": "perbaikan",
+      "skala_usaha": "kecil",
+      "waktu_respon_jam": 15.65,
+      "risiko_batal": 0.498,
+      "status": "batal"
+    },
+    {
+      "order_id": "ORD-01431",
+      "tanggal_order": "2026-11-07 18:05",
+      "skenario": "perbaikan",
+      "skala_usaha": "besar",
+      "waktu_respon_jam": 39.02,
+      "risiko_batal": 0.498,
+      "status": "selesai"
+    },
+    {
+      "order_id": "ORD-01282",
+      "tanggal_order": "2026-09-07 17:32",
+      "skenario": "beli_part",
+      "skala_usaha": "besar",
+      "waktu_respon_jam": 18.32,
+      "risiko_batal": 0.496,
+      "status": "selesai"
+    },
+    {
+      "order_id": "ORD-01365",
+      "tanggal_order": "2026-10-14 19:46",
+      "skenario": "beli_unit",
+      "skala_usaha": "besar",
+      "waktu_respon_jam": 13.14,
+      "risiko_batal": 0.483,
+      "status": "batal"
+    },
+    {
+      "order_id": "ORD-01343",
+      "tanggal_order": "2026-10-06 17:15",
+      "skenario": "servis_berkala",
+      "skala_usaha": "menengah",
+      "waktu_respon_jam": 16.95,
+      "risiko_batal": 0.479,
+      "status": "selesai"
+    },
+    {
+      "order_id": "ORD-01413",
+      "tanggal_order": "2026-10-30 17:37",
+      "skenario": "servis_berkala",
+      "skala_usaha": "menengah",
+      "waktu_respon_jam": 16.34,
+      "risiko_batal": 0.474,
+      "status": "batal"
+    },
+    {
+      "order_id": "ORD-01408",
+      "tanggal_order": "2026-10-29 10:03",
+      "skenario": "beli_part",
+      "skala_usaha": "menengah",
+      "waktu_respon_jam": 18.51,
+      "risiko_batal": 0.47,
+      "status": "selesai"
+    },
+    {
+      "order_id": "ORD-01269",
+      "tanggal_order": "2026-09-01 19:12",
+      "skenario": "beli_part",
+      "skala_usaha": "menengah",
+      "waktu_respon_jam": 13.76,
+      "risiko_batal": 0.47,
+      "status": "batal"
+    }
+  ]
+}

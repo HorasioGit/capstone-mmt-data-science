@@ -1,0 +1,6 @@
+model,threshold,f1,precision,recall,roc_auc,pr_auc
+Dummy (mayoritas),0.5,0.0,0.0,0.0,0.5,0.249
+Aturan: respon > 12 jam,-,0.358,0.395,0.327,0.581,0.297
+Logistic Regression,0.34,0.423,0.282,0.846,0.632,0.335
+Gradient Boosting,0.5,0.476,0.374,0.654,0.66,0.385
+Random Forest (default),0.5,0.423,0.366,0.5,0.652,0.37

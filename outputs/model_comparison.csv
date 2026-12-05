@@ -1,0 +1,6 @@
+model,precision@5,recall@5,hit_rate@5,coverage,salah_merek
+Popularitas (baseline),0.2368,0.4446,0.716,0.0706,0.0
+Co-occurrence (count),0.3017,0.5761,0.7852,0.4,0.0
+Content-based (TF-IDF),0.0477,0.0911,0.2291,0.8941,0.6456
+Hybrid alpha=0.9 tanpa aturan merek,0.3041,0.5825,0.79,0.7412,0.1772
+Hybrid alpha=0.9 + aturan merek,0.3041,0.5825,0.79,0.5882,0.0
