@@ -1,0 +1,131 @@
+customer_id,sektor_industri,kota,skala_usaha,jumlah_mesin,kontrak_servis_berkala,aktif_sejak,pernah_order
+CUST-0001,Konstruksi,Lamongan,menengah,2,True,2025-11-28,True
+CUST-0002,Tekstil & Garmen,Gresik,kecil,1,False,2026-02-23,True
+CUST-0003,Kayu & Furnitur,Surabaya,besar,4,False,2022-11-17,True
+CUST-0004,Plastik & Kemasan,Surabaya,menengah,2,False,2022-05-31,True
+CUST-0005,Makanan & Minuman,Gresik,menengah,2,False,2026-05-28,True
+CUST-0006,Makanan & Minuman,Surabaya,kecil,1,False,2023-09-05,True
+CUST-0007,Kayu & Furnitur,Surabaya,kecil,1,False,2023-01-05,True
+CUST-0008,Kimia & Farmasi,Surabaya,menengah,2,True,2023-06-22,True
+CUST-0009,Percetakan,Surabaya,menengah,2,False,2026-01-29,True
+CUST-0010,Kayu & Furnitur,Surabaya,menengah,1,True,2022-07-14,True
+CUST-0011,Makanan & Minuman,Surabaya,menengah,2,False,2022-01-06,True
+CUST-0012,Makanan & Minuman,Sidoarjo,kecil,1,False,2025-06-11,True
+CUST-0013,Makanan & Minuman,Sidoarjo,kecil,1,False,2025-11-25,True
+CUST-0014,Konstruksi,Surabaya,kecil,1,False,2025-05-10,True
+CUST-0015,Plastik & Kemasan,Sidoarjo,menengah,2,False,2022-07-04,True
+CUST-0016,Makanan & Minuman,Luar Jawa Timur,menengah,1,True,2024-08-07,True
+CUST-0017,Lainnya,Sidoarjo,besar,4,True,2021-10-17,True
+CUST-0018,Logam & Fabrikasi,Gresik,kecil,1,True,2026-06-15,True
+CUST-0019,Kayu & Furnitur,Lamongan,kecil,1,False,2023-06-17,True
+CUST-0020,Kimia & Farmasi,Sidoarjo,kecil,1,True,2025-07-06,True
+CUST-0021,Logam & Fabrikasi,Surabaya,menengah,2,True,2022-02-15,True
+CUST-0022,Makanan & Minuman,Sidoarjo,menengah,1,False,2026-08-27,True
+CUST-0023,Logam & Fabrikasi,Pasuruan,besar,3,True,2025-10-06,True
+CUST-0024,Lainnya,Malang,kecil,1,False,2022-04-05,True
+CUST-0025,Makanan & Minuman,Surabaya,menengah,2,False,2023-03-11,True
+CUST-0026,Logam & Fabrikasi,Gresik,menengah,2,True,2023-10-12,True
+CUST-0027,Plastik & Kemasan,Surabaya,kecil,1,False,2021-09-26,True
+CUST-0028,Tekstil & Garmen,Sidoarjo,kecil,1,False,2025-07-03,True
+CUST-0029,Tekstil & Garmen,Pasuruan,kecil,1,False,2021-12-08,True
+CUST-0030,Otomotif & Bengkel,Surabaya,kecil,1,False,2026-07-23,False
+CUST-0031,Kimia & Farmasi,Surabaya,menengah,1,False,2026-03-25,True
+CUST-0032,Tekstil & Garmen,Sidoarjo,kecil,1,True,2026-09-21,True
+CUST-0033,Tekstil & Garmen,Malang,besar,3,False,2023-01-15,True
+CUST-0034,Percetakan,Sidoarjo,kecil,1,False,2026-01-25,True
+CUST-0035,Makanan & Minuman,Gresik,menengah,1,True,2025-07-27,True
+CUST-0036,Konstruksi,Sidoarjo,kecil,1,False,2025-11-27,True
+CUST-0037,Kayu & Furnitur,Surabaya,menengah,2,False,2022-02-03,True
+CUST-0038,Logam & Fabrikasi,Surabaya,kecil,1,False,2023-08-05,True
+CUST-0039,Kayu & Furnitur,Mojokerto,kecil,1,False,2024-03-18,True
+CUST-0040,Makanan & Minuman,Surabaya,kecil,1,False,2023-01-08,True
+CUST-0041,Lainnya,Surabaya,kecil,1,False,2023-11-09,True
+CUST-0042,Konstruksi,Lamongan,menengah,2,False,2023-06-21,True
+CUST-0043,Makanan & Minuman,Luar Jawa Timur,besar,3,False,2026-05-19,True
+CUST-0044,Plastik & Kemasan,Sidoarjo,menengah,1,False,2023-02-24,True
+CUST-0045,Makanan & Minuman,Sidoarjo,menengah,1,False,2022-03-04,True
+CUST-0046,Lainnya,Gresik,menengah,1,False,2023-07-13,True
+CUST-0047,Tekstil & Garmen,Surabaya,kecil,1,False,2024-02-13,True
+CUST-0048,Tekstil & Garmen,Mojokerto,menengah,1,True,2023-07-27,True
+CUST-0049,Tekstil & Garmen,Pasuruan,besar,3,True,2024-03-09,True
+CUST-0050,Konstruksi,Surabaya,kecil,1,False,2026-02-22,True
+CUST-0051,Percetakan,Mojokerto,kecil,1,False,2025-03-07,True
+CUST-0052,Otomotif & Bengkel,Mojokerto,besar,5,False,2023-09-28,True
+CUST-0053,Konstruksi,Sidoarjo,menengah,2,False,2025-04-24,True
+CUST-0054,Lainnya,Surabaya,menengah,1,True,2024-08-02,True
+CUST-0055,Plastik & Kemasan,Surabaya,besar,5,True,2025-05-25,True
+CUST-0056,Kimia & Farmasi,Sidoarjo,menengah,1,False,2023-05-20,True
+CUST-0057,Logam & Fabrikasi,Surabaya,menengah,1,True,2021-12-26,True
+CUST-0058,Tekstil & Garmen,Lamongan,menengah,1,True,2021-10-30,True
+CUST-0059,Lainnya,Luar Jawa Timur,menengah,1,False,2026-01-20,True
+CUST-0060,Otomotif & Bengkel,Surabaya,menengah,1,True,2024-08-14,True
+CUST-0061,Plastik & Kemasan,Gresik,menengah,1,True,2024-05-05,True
+CUST-0062,Makanan & Minuman,Mojokerto,kecil,1,False,2026-10-18,True
+CUST-0063,Konstruksi,Lamongan,menengah,1,False,2025-09-20,True
+CUST-0064,Kimia & Farmasi,Gresik,besar,3,True,2024-05-25,True
+CUST-0065,Kimia & Farmasi,Mojokerto,menengah,1,False,2022-03-18,True
+CUST-0066,Lainnya,Pasuruan,kecil,1,False,2023-01-31,True
+CUST-0067,Plastik & Kemasan,Surabaya,kecil,1,False,2025-11-29,True
+CUST-0068,Makanan & Minuman,Surabaya,besar,3,True,2025-05-28,True
+CUST-0069,Kayu & Furnitur,Lamongan,menengah,1,True,2023-03-24,True
+CUST-0070,Percetakan,Surabaya,kecil,1,False,2022-03-18,True
+CUST-0071,Logam & Fabrikasi,Sidoarjo,kecil,1,False,2025-05-14,True
+CUST-0072,Otomotif & Bengkel,Lamongan,besar,4,False,2021-09-29,True
+CUST-0073,Tekstil & Garmen,Sidoarjo,kecil,1,False,2022-06-02,True
+CUST-0074,Makanan & Minuman,Sidoarjo,menengah,1,False,2025-02-09,True
+CUST-0075,Kayu & Furnitur,Sidoarjo,kecil,1,False,2023-07-03,True
+CUST-0076,Kayu & Furnitur,Pasuruan,menengah,2,False,2026-11-04,True
+CUST-0077,Makanan & Minuman,Pasuruan,besar,4,True,2025-10-29,True
+CUST-0078,Kayu & Furnitur,Surabaya,menengah,1,True,2025-03-05,True
+CUST-0079,Kayu & Furnitur,Sidoarjo,menengah,1,False,2025-10-18,True
+CUST-0080,Tekstil & Garmen,Surabaya,menengah,1,False,2025-06-06,True
+CUST-0081,Plastik & Kemasan,Surabaya,menengah,2,False,2022-12-16,True
+CUST-0082,Logam & Fabrikasi,Surabaya,kecil,1,False,2026-10-28,False
+CUST-0083,Plastik & Kemasan,Luar Jawa Timur,besar,4,True,2024-10-12,True
+CUST-0084,Otomotif & Bengkel,Surabaya,menengah,2,False,2025-10-01,True
+CUST-0085,Kimia & Farmasi,Surabaya,kecil,1,False,2024-01-13,True
+CUST-0086,Kayu & Furnitur,Surabaya,kecil,1,False,2022-04-08,True
+CUST-0087,Plastik & Kemasan,Mojokerto,kecil,1,False,2026-04-24,True
+CUST-0088,Makanan & Minuman,Gresik,kecil,1,True,2026-11-03,False
+CUST-0089,Otomotif & Bengkel,Sidoarjo,kecil,1,False,2024-02-08,True
+CUST-0090,Plastik & Kemasan,Lamongan,kecil,1,False,2026-01-26,True
+CUST-0091,Percetakan,Mojokerto,menengah,2,False,2024-06-24,True
+CUST-0092,Makanan & Minuman,Mojokerto,kecil,1,False,2022-03-20,True
+CUST-0093,Logam & Fabrikasi,Sidoarjo,kecil,1,True,2023-06-22,True
+CUST-0094,Lainnya,Surabaya,kecil,1,False,2024-08-16,True
+CUST-0095,Tekstil & Garmen,Sidoarjo,kecil,1,False,2022-09-01,True
+CUST-0096,Makanan & Minuman,Mojokerto,menengah,2,False,2023-06-01,True
+CUST-0097,Kayu & Furnitur,Surabaya,kecil,1,False,2025-12-23,True
+CUST-0098,Logam & Fabrikasi,Mojokerto,menengah,1,False,2026-09-21,True
+CUST-0099,Makanan & Minuman,Surabaya,menengah,1,False,2022-09-10,True
+CUST-0100,Kayu & Furnitur,Sidoarjo,menengah,2,False,2023-08-07,True
+CUST-0101,Makanan & Minuman,Surabaya,menengah,2,True,2023-01-28,True
+CUST-0102,Plastik & Kemasan,Gresik,menengah,2,True,2026-03-18,True
+CUST-0103,Otomotif & Bengkel,Surabaya,kecil,1,False,2024-05-22,True
+CUST-0104,Tekstil & Garmen,Surabaya,kecil,1,False,2022-04-24,True
+CUST-0105,Lainnya,Gresik,kecil,1,False,2023-11-30,True
+CUST-0106,Lainnya,Sidoarjo,menengah,2,True,2026-07-16,True
+CUST-0107,Percetakan,Pasuruan,besar,4,True,2023-11-18,True
+CUST-0108,Makanan & Minuman,Sidoarjo,menengah,2,False,2023-01-29,True
+CUST-0109,Plastik & Kemasan,Pasuruan,besar,5,True,2023-04-25,True
+CUST-0110,Plastik & Kemasan,Pasuruan,kecil,1,False,2021-11-19,True
+CUST-0111,Makanan & Minuman,Surabaya,kecil,1,False,2025-05-24,True
+CUST-0112,Kayu & Furnitur,Surabaya,menengah,2,False,2025-11-30,True
+CUST-0113,Makanan & Minuman,Pasuruan,kecil,1,False,2026-02-26,False
+CUST-0114,Plastik & Kemasan,Surabaya,besar,5,False,2026-10-30,True
+CUST-0115,Otomotif & Bengkel,Surabaya,kecil,1,False,2026-05-16,True
+CUST-0116,Otomotif & Bengkel,Sidoarjo,besar,4,True,2022-10-27,True
+CUST-0117,Plastik & Kemasan,Surabaya,menengah,2,True,2024-05-20,True
+CUST-0118,Otomotif & Bengkel,Surabaya,kecil,1,False,2025-12-31,True
+CUST-0119,Kimia & Farmasi,Surabaya,kecil,1,False,2022-02-10,True
+CUST-0120,Konstruksi,Surabaya,kecil,1,False,2022-04-21,True
+CUST-0121,Tekstil & Garmen,Surabaya,besar,4,False,2022-09-27,True
+CUST-0122,Makanan & Minuman,Sidoarjo,menengah,1,True,2024-08-25,True
+CUST-0123,Plastik & Kemasan,Mojokerto,menengah,1,True,2024-03-30,True
+CUST-0124,Kayu & Furnitur,Malang,besar,3,False,2025-12-25,True
+CUST-0125,Plastik & Kemasan,Surabaya,kecil,1,True,2023-04-25,True
+CUST-0126,Otomotif & Bengkel,Malang,menengah,2,False,2026-03-20,True
+CUST-0127,Logam & Fabrikasi,Surabaya,kecil,1,False,2024-01-26,True
+CUST-0128,Lainnya,Surabaya,menengah,1,False,2024-05-01,True
+CUST-0129,Percetakan,Mojokerto,kecil,1,True,2024-07-27,True
+CUST-0130,Tekstil & Garmen,Malang,besar,3,True,2022-11-03,True
