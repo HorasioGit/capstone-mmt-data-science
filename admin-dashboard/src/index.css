@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@import "@fontsource-variable/plus-jakarta-sans";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* biru-putih: navy untuk bingkai, biru untuk aksi, latar biru sangat muda */
+  --color-navy: #0c2d57;
+  --color-navy-2: #16407a;
+  --color-brand: #1f6fd1;
+  --color-brand-soft: #e7f0fb;
+  --color-page: #f3f7fc;
+  --color-line: #dce6f2;
+  --color-ink: #0f1f33;
+  --color-ink-2: #5a6b80;
+
+  /* data & status */
+  --color-series-1: #257de0;
+  --color-series-2: #f47230;
+  --color-good: #0aac23;
+  --color-warning: #fbb315;
+  --color-serious: #f18a59;
+  --color-critical: #dc3c3d;
+}
+
+body {
+  @apply bg-page text-ink antialiased;
+  font-feature-settings: "tnum" 0;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
